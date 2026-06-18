@@ -1,0 +1,12 @@
+# All packages must have pre-built Windows wheels (no compilation)
+# Compatible with Python 3.13
+
+chromadb
+python-evtx==0.7.4
+fastapi
+uvicorn[standard]
+python-dotenv
+tqdm
+requests
+rich
+google-genai>=2.8.0
